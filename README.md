@@ -75,32 +75,44 @@
 ## Featured projects
 
 ### 1. TAIMAKO Care: healthcare navigation for Nigeria
-- **Summary:** Helps people understand their next step, explore care options and plan a visit. Web care is under evaluation; WhatsApp access is planned.
+
+TAIMAKO means help or support in Hausa. The platform helps people in Nigeria explain a health concern, understand a sensible next step and explore facilities when in-person care is needed. It also helps them prepare for a visit and plan the journey. Web care is under evaluation and WhatsApp access is planned. It does not replace a health professional or emergency services.
+
 - [Live Site](https://taimako-care.vercel.app/) | [GitHub Repository](https://github.com/Maajolawasanjo/taimako-care)
 
 ### 2. Tsira: flood-aware route planner for Lagos
+
+When it rains in Lagos, the fastest road is not always the best one. Tsira puts a lower-flood-risk route beside the fastest one and shows the extra distance, the extra time and the risky stretches. Its rule-based score uses elevation, closeness to water, flatness, road type and rainfall. Drivers can switch between sedan and SUV, report a flooded road and share the result on WhatsApp.
+
 - **Tech Stack:** `JavaScript` `Leaflet` `Python` `OSMnx`
-- **Summary:** Compares the fastest route with a lower-flood-risk route, using a rule-based score from elevation, water, road type and rainfall.
 - [Live Demo](https://tsira.vercel.app/) | [GitHub Repository](https://github.com/Maajolawasanjo/tsira)
 
 ### 3. SmartHub AgroChain: agricultural sourcing and coordination
+
+Agricultural supply depends on clear information and good coordination. SmartHub AgroChain is built to organise sourcing and supply between producers, buyers and SmartHub operations. It brings the work of finding, arranging and following up on produce into one place, with a focus on procurement and delivery.
+
 - **Tech Stack:** `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `Supabase`
-- **Summary:** Coordinates agricultural sourcing and supply information between producers, buyers and SmartHub operations.
 - [Live Demo](https://smarthub-agrochain-ten.vercel.app/) | [GitHub Repository](https://github.com/Maajolawasanjo/SmartHub-AgroChain)
 
 ### 4. OrderFlow Nexus: desktop commerce and logistics
+
+A Java desktop application that brings commerce and logistics into one system. It covers escrow payments, inventory management, delivery simulation and PDF invoicing. Role-based dashboards give each type of user a view suited to their work, with PostgreSQL storing the data.
+
 - **Tech Stack:** `Java` `PostgreSQL` `Swing GUI`
-- **Summary:** Java desktop commerce and logistics platform featuring escrow payments, inventory management, delivery simulation, PDF invoicing, and role-based dashboards.
 - [GitHub Repository](https://github.com/Maajolawasanjo/OrderFlow-Nexus)
 
 ### 5. Diabetic Eye Detection
+
+Diabetic retinopathy is eye damage caused by diabetes, and finding it early matters. This project explores grading its severity from eye images, with the work set out in a Jupyter Notebook. It is a learning and research project, not a tool for medical diagnosis.
+
 - **Tech Stack:** `Python` `Jupyter Notebook`
-- **Summary:** Grades the severity of diabetic retinopathy. A project notebook, not for medical diagnosis.
 - [GitHub Repository](https://github.com/Maajolawasanjo/diabetic-eye-grading)
 
 ### 6. Prepify AI: academic command center
+
+Students often juggle notes, resources and goals across many apps. Prepify AI is a live prototype of one academic command centre for them. It is designed to support study workflows, bring resources together, create mind maps and keep learning goals in view.
+
 - **Tech Stack:** `Next.js` `Tailwind CSS` `AI APIs`
-- **Summary:** AI-powered student academic command center designed to manage study workflows, resource synthesis, mind mapping, and learning goals.
 - [Live Demo](https://app-ba1qsiqmh7up.appmedo.com/)
 
 <img src="./github-profile-assets/divider.svg" width="100%" />
